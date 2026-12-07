@@ -1,0 +1,10 @@
+/* One menu for every East Texas Legacy page */
+.etl-nav{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1.2rem;padding:calc(.7rem + env(safe-area-inset-top,0px)) max(4vw,1.1rem) .7rem;background:#F7F3EA;color:#1C1917;border-bottom:1px solid #E4DCCB;font:600 .95rem/1.35 "Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:40;text-align:left}
+.etl-nav a{color:#57534E;text-decoration:none}
+.etl-nav a:hover,.etl-nav a:focus{color:#1C1917;text-decoration:underline}
+.etl-nav .etl-home{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:1.08rem;color:#1C1917;margin-right:auto;white-space:nowrap}
+.etl-nav .etl-links{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem 1.05rem}
+.etl-nav .etl-co{color:#fff;background:#2B6C8F;padding:.26rem .8rem;border-radius:999px}
+.etl-nav .etl-co:hover,.etl-nav .etl-co:focus{color:#fff}
+@media (prefers-color-scheme:dark){.etl-nav{background:#11140F;color:#ECEAE6;border-bottom-color:#2E3529}.etl-nav a{color:#B5ADA3}.etl-nav a:hover,.etl-nav a:focus,.etl-nav .etl-home{color:#ECEAE6}.etl-nav .etl-co{color:#fff}}
+@media print{.etl-nav{display:none}}
