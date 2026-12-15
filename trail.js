@@ -15,7 +15,7 @@ var P={
  'old-ways.html':{t:'Piney Woods ways',img:'img/hist/hc-fastrill-mule-1928.jpg',pos:'50% 8%',hook:'Riding the Ring, party lines, dog-trot houses, cane syrup and shape notes.'},
  'lost-to-the-lake.html':{t:'Lost to the lake',img:'img/hist/paddlers.jpg',hook:'Sam Rayburn Reservoir sits on top of a community, family farms and graves that didn’t move.'},
  'candy-man.html':{t:'The Candy Man and the lake',img:'img/hist/hc-neches-mist.jpg',hook:'In August 1973, police dug in the pines near Lake Sam Rayburn. One of the victims still has no name.'},
- 'heroes.html':{t:'The ones who stood up for this place',img:'img/hero-rosier.jpg',pos:'50% 40%',hook:'Lady Bird Johnson, Lance Rosier and the neighbors who wouldn’t quit.'},
+ 'heroes.html':{t:'The ones who stood up for the Piney Woods',img:'img/hero-rosier.jpg',pos:'50% 40%',hook:'Lady Bird Johnson, Lance Rosier and the neighbors who wouldn’t quit.'},
  'recipes.html':{t:'Put it on the table',img:'img/mayhaw-jelly.jpg',pos:'50% 75%',hook:'Mayhaw jelly, skillet cornbread, fried catfish, hushpuppies and chicken and dumplings.'},
  'wild-foods.html':{t:'Wild foods of the Piney Woods',img:'img/plants/persimmon.jpg',hook:'Mayhaws, muscadines, persimmons and pawpaws, with the poisonous look-alike for every one.'},
  'events.html':{t:'What’s coming up',img:'img/hist/hc-timberland-theater-1942.jpg',hook:'Festivals, parades and gatherings around Deep East Texas, each linked to its source.'},
